@@ -42,7 +42,7 @@ WAZY Executor es un inyector y ejecutor de scripts de próxima generación, dise
 
 ## ⚠️ Descargo de Responsabilidad (Disclaimer)
 
-Este proyecto fue desarrollado **únicamente con fines educativos y de investigación**. 
+Este proyecto fue desarrollado **por diversion**. 
 
 El uso de este ejecutor para inyectar código en plataformas de terceros puede violar los Términos de Servicio (ToS) de dichas plataformas. El creador de **WAZY Executor** no se hace responsable del mal uso de esta herramienta, baneos de cuentas, ni de posibles daños derivados del uso de scripts maliciosos creados por terceros. Úsalo bajo tu propio riesgo.
 
